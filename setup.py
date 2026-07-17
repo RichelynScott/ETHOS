@@ -45,7 +45,7 @@ setup(
             "matplotlib~=3.7.1",
             "numpy~=1.24.3",
             "sentence_transformers==2.2.2",
-            "torch==2.0.0",
+            "torch==2.13.0",
             "termcolor~=2.3.0",
             "umap~=0.1.1",
         ],
